@@ -217,5 +217,5 @@ modules:
     sources:
       - type: git
         url: "https://github.com/mfat/tvhplayer.git"
-        tag: v4.8.0
-        commit: 6e27833b1d8e6a71fd63f11d9dc8f79d11875d01
+        tag: v4.8.1
+        commit: 842b05edb6b429b02c41ddfa5de9d232bd1de7de
